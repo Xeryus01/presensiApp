@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "930413575502",
+    "project_id": "presensiapp-900a3",
+    "storage_bucket": "presensiapp-900a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930413575502:android:ee6ec8f907d6efad1e721f",
+        "android_client_info": {
+          "package_name": "com.example.presensi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "930413575502-hun2q9ogk55nn4lhmjs07303t3d29ail.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg0thIobT7NbshjtJM96ZjHRMT0tMCclY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "930413575502-hun2q9ogk55nn4lhmjs07303t3d29ail.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
